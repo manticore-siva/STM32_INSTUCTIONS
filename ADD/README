@@ -1,0 +1,7 @@
+This Instruction used to add two values and store to destination register
+
+Syntax
+
+ADD Destnation register, Val1 Register , Val2 REgister
+
+ADD R0, R1, R0This Instruction used to add two values and store to destination register
